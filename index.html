@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Furniro Hero Section</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 22px;
+    }
+
+    .nav-link {
+      font-weight: 500;
+    }
+
+    .nav-icons img {
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 90vh;
+      background: url("/Assets/scandinavian-interior-mockup-wall-decal-background\ 1.svg")
+        center/cover no-repeat;
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero::before {
+      content: "";
+     position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-card {
+      background: #fff3e3;
+      padding: 40px;
+      border-radius: 6px;
+      max-width: 480px;
+    }
+
+    .hero-card small {
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: #555;
+    }
+
+    .hero-card h1 {
+      font-weight: 700;
+      color: #b88e2f;
+      line-height: 1.2;
+    }
+
+    .hero-card p {
+      color: #666;
+      font-size: 15px;
+    }
+
+    .btn-buy {
+      background: #b88e2f;
+      color: #fff;
+      padding: 12px 32px;
+      border-radius: 0;
+      font-weight: 600;
+    }
+
+    .btn-buy:hover {
+      background: #a07a25;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="/Assets/Frame 168.svg" width="150">
+      
+    </a>
+
+    <!-- Toggle -->
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav -->
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav mx-auto gap-4">
+        <li class="nav-item fw-bold"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item fw-bold"><a class="nav-link" href="#">Shop</a></li>
+        <li class="nav-item fw-bold"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item fw-bold"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+
+      <!-- Icons -->
+      <div class="nav-icons d-flex gap-3">
+        <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png">
+        <img src="/Assets/akar-icons_search.svg">
+        <img src="/Assets/akar-icons_heart.svg">
+        <img src="/Assets/ant-design_shopping-cart-outlined (1).svg">
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero">
+  <div class="container hero-content">
+    <div class="row justify-content-end">
+      <div class="col-lg-6 col-md-8">
+
+        <div class="hero-card shadow">
+          <small>New Arrival</small>
+
+          <h1 class="mt-2">
+            Discover Our <br>
+            New Collection
+          </h1>
+
+          <p class="mt-3">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Ut elit tellus, luctus nec ullamcorper mattis.
+          </p>
+
+          <button class="btn btn-buy mt-3">BUY NOW</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+<section class="browse-range py-5">
+  <div class="container">
+    <div class="row text-center mb-4">
+      <div class="col-12">
+        <h2>Browse The Range</h2>
+        <p class="text-muted">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="range-card">
+          <img src="/Assets/Mask Group.svg" class="img-fluid" alt="Dining">
+          <h5 class="mt-3 text-center">Dining</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="range-card">
+          <img src="/Assets/Image-living room.svg" class="img-fluid" alt="Living">
+          <h5 class="mt-3 text-center">Living</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="range-card">
+          <img src="/Assets/Mask Group (3).jpg" class="img-fluid" alt="Bedroom">
+          <h5 class="mt-3 text-center">Bedroom</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- album -->
+    <div class="album py-5 bg-body-tertiary">
+        <div class="container">
+            <!-- CENTERED HEADING -->
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Our Products</h2>
+      </div>
+      
+          <!-- ROW -->
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+      
+            <!-- CARD 1 -->
+            <div class="col">
+              <div class="card shadow-sm h-100">
+                <img src="./Assets/Images.svg" alt="">
+                <div class="card-body">
+                  <p class="card-text">Syltherine</p>
+                  <p class="card-text">Stylish cafe chair</p>
+                  <p class="card-text">Rp 2.500.000</p>Rp 2.500.000
+
+                </div>
+              </div>
+            </div>
+      
+            <!-- CARD 2 -->
+            <div class="col">
+              <div class="card shadow-sm h-100">
+               <img src="/Assets/Images (17).jpg" alt="">
+                <div class="card-body">
+                   <p class="card-text">Syltherine</p>
+                  <p class="card-text">Stylish cafe chair</p>
+                  <p class="card-text">Rp 2.500.000</p>Rp 2.500.000
+
+                </div>
+              </div>
+            </div>
+      
+            <!-- CARD 3 -->
+            <div class="col">
+              <div class="card shadow-sm h-100">
+                <img src="/Assets/Images (2).png" alt="">
+                <div class="card-body">
+                   <p class="card-text">Syltherine</p>
+                  <p class="card-text">Stylish cafe chair</p>
+                  <p class="card-text">Rp 2.500.000</p>Rp 2.500.000
+
+                </div>
+              </div>
+            </div>
+      
+            <!-- CARD 4 -->
+            <div class="col">
+              <div class="card shadow-sm h-100">
+               <img src="/Assets/Images (17).jpg" alt="">
+                <div class="card-body">
+                   <p class="card-text">Syltherine</p>
+                  <p class="card-text">Stylish cafe chair</p>
+                  <p class="card-text">Rp 2.500.000</p>Rp 2.500.000
+
+                </div>
+              </div>
+            </div>
+      
+            <!-- CARD 5 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                  <img src="/Assets/Images.svg" alt="">
+                  <div class="card-body">
+                    <p class="card-text">Syltherine</p>
+                  <p class="card-text">Stylish cafe chair</p>
+                  <p class="card-text">Rp 2.500.000</p>Rp 2.500.000
+
+                  </div>
+                </div>
+              </div>
+      
+            <!-- CARD 6 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                  <img src="/Assets/Images (17).jpg" alt="">
+                  <div class="card-body">
+                     <p class="card-text">Syltherine</p>
+                  <p class="card-text">Stylish cafe chair</p>
+                  <p class="card-text">Rp 2.500.000</p>Rp 2.500.000
+
+                  </div>
+                </div>
+              </div>
+      
+            <!-- CARD 7 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                  <img src="/Assets/Images (2).png" alt="">
+                  <div class="card-body">
+                     <p class="card-text">Syltherine</p>
+                  <p class="card-text">Stylish cafe chair</p>
+                  <p class="card-text">Rp 2.500.000</p>Rp 2.500.000
+
+                  </div>
+                </div>
+              </div>
+      
+            <!-- CARD 8 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                  <img src="/Assets/Images.svg" alt="">
+                  <div class="card-body">
+                     <p class="card-text">Syltherine</p>
+                  <p class="card-text">Stylish cafe chair</p>
+                  <p class="card-text">Rp 2.500.000</p>Rp 2.500.000
+
+                  </div>
+                </div>
+              </div>
+      
+          </div>
+        </div>
+      </div>
+      <button type="button" class="btn btn-light divine">Show More</button>
+      
+
+
+
+
+
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
